@@ -12,3 +12,4 @@ Sent a slack to Yuncongs about organizing `data`. Making a backup copy and then 
 
 2) Current draft of organization: https://github.com/CodingDonky/MouseBrainAtlas/blob/master/README.md 
   - Move to the main Repo. Clean up.
+  - COMPLETE the pipeline relative to Yuncong's pipeline (https://github.com/mistycheney/MouseBrainAtlas/blob/master/doc/Preprocessing.md)
